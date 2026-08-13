@@ -24,7 +24,7 @@ public class Plugin : IPlugin
         var menuItem = new CustomToolStripMenuItem(
             CustomToolStripMenuItemWindowType.Main,
             CustomToolStripMenuItemCategory.Windows,
-            new ToolStripMenuItem("CommsInfo"));
+            new ToolStripMenuItem("Frequency Info"));
         menuItem.Item.Click += (_, _) => OpenCommsInfo();
 
         MMI.AddCustomMenuItem(menuItem);
