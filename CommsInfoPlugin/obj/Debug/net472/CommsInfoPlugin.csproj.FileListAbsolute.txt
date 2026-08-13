@@ -1,0 +1,10 @@
+C:\xampp\htdocs\Comms-Plugin\CommsInfoPlugin\obj\Debug\net472\CommsInfoPlugin.csproj.AssemblyReference.cache
+C:\xampp\htdocs\Comms-Plugin\CommsInfoPlugin\obj\Debug\net472\CommsInfoPlugin.GeneratedMSBuildEditorConfig.editorconfig
+C:\xampp\htdocs\Comms-Plugin\CommsInfoPlugin\obj\Debug\net472\CommsInfoPlugin.AssemblyInfoInputs.cache
+C:\xampp\htdocs\Comms-Plugin\CommsInfoPlugin\obj\Debug\net472\CommsInfoPlugin.AssemblyInfo.cs
+C:\xampp\htdocs\Comms-Plugin\CommsInfoPlugin\obj\Debug\net472\CommsInfoPlugin.csproj.CoreCompileInputs.cache
+C:\xampp\htdocs\Comms-Plugin\CommsInfoPlugin\bin\Debug\net472\CommsInfoPlugin.dll
+C:\xampp\htdocs\Comms-Plugin\CommsInfoPlugin\bin\Debug\net472\CommsInfoPlugin.pdb
+C:\xampp\htdocs\Comms-Plugin\CommsInfoPlugin\obj\Debug\net472\CommsInfoPlugin.dll
+C:\xampp\htdocs\Comms-Plugin\CommsInfoPlugin\obj\Debug\net472\CommsInfoPlugin.pdb
+C:\xampp\htdocs\Comms-Plugin\CommsInfoPlugin\obj\Debug\net472\CommsInfoPlugin.sourcelink.json
