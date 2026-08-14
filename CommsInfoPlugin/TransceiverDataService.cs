@@ -16,7 +16,7 @@ namespace CommsInfoPlugin;
 /// </summary>
 public sealed class TransceiverDataService : IDisposable
 {
-    const string DataUrl = "https://data.vatsim.net/v3/transceivers-data.json";
+    const string DataUrl = "https://ozserver.org/api/v1/afv/transceivers";
     static readonly TimeSpan PollInterval = TimeSpan.FromSeconds(15);
 
     readonly HttpClient _httpClient = new();
